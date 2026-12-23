@@ -25,6 +25,7 @@ Step-by-step reference guides for working with Ignition in a professional develo
 - [Kubernetes](./guides/kubernetes/intro.md) - Running Ignition on a cluster: StatefulSets, PVCs, external secrets, module distribution, and GitOps config sync.
 - [Observability](./guides/observability/intro.md) - Gateway telemetry via the OTel Java agent, and the metrics and log stack that collects and visualizes those signals.
 - [Version Control](./guides/version-control/intro.md) - Git workflows for Ignition projects: workstation setup, branching, pull requests, and more.
+- [Image Build or Config Sync](./guides/deployment-patterns.md) - Choose between baking projects into a container image and syncing them from Git.
 
 ### Labs
 
