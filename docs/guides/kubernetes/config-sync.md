@@ -9,6 +9,8 @@ Ignition stores projects, tag configurations, and resource configuration on disk
 
 The recommended approach is the [Stoker operator](../../tools/stoker-operator.md), which uses a `GatewaySync` custom resource to keep gateways continuously in sync with a Git repository. After the initial sync, Stoker pushes changes to running gateways by triggering Ignition's built-in project and config scan APIs - the gateway reloads updated resources without restarting.
 
+Baking the files into a custom image is the main alternative. [Image Build or Config Sync](../deployment-patterns.md) compares the two.
+
 ## How Stoker Config Sync Works
 
 Stoker uses a controller + agent architecture:
