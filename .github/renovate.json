@@ -8,7 +8,7 @@
   "customManagers": [
     {
       "customType": "regex",
-      "managerFilePatterns": ["^src/constants\\.ts$"],
+      "managerFilePatterns": ["/^src/constants\\.ts$/"],
       "matchStrings": [
         "IGNITION_VERSION\\s*=\\s*['\"](?<currentValue>[^'\"]+)['\"]"
       ],
