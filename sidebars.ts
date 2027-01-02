@@ -62,6 +62,7 @@ const sidebars: SidebarsConfig = {
             "guides/version-control/merge-a-pull-request",
           ],
         },
+        "guides/deployment-patterns",
       ],
     },
     {

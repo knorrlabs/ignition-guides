@@ -40,4 +40,5 @@ For a walkthrough of setting up config sync in a real Ignition deployment - incl
 
 ## See Also
 
+- [Image Build or Config Sync](../guides/deployment-patterns.md): when to use Stoker, when to build an image, and how to start from a local ignition-stack project
 - [External Secrets](../guides/kubernetes/external-secrets.md): how the SSH key Stoker uses for Git authentication is provisioned from a cloud secret store into a Kubernetes Secret
